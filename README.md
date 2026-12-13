@@ -1,6 +1,6 @@
 # Archive: Documents + FreeFire
 
-Полные архивы прикреплены к [Release v1](../../releases/download/v1/):
+Прямые ссылки на скачивание (Release v1):
 
 | Файл | Размер | Содержимое |
 |---|---|---|
@@ -12,3 +12,6 @@
 ```bash
 gh release download v1 --repo gireevbatyr2-a11y/files-archive
 ```
+
+- [Documents.zip](https://github.com/gireevbatyr2-a11y/files-archive/releases/download/v1/Documents.zip) — 692 МБ
+- [FreeFire.zip](https://github.com/gireevbatyr2-a11y/files-archive/releases/download/v1/FreeFire.zip) — 476 МБ
